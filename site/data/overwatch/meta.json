@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T14:57:01+00:00",
+ "updated_at": "2026-12-07T17:37:00+00:00",
  "source": "https://overwatch.blizzard.com/en-us/rates/",
  "heroes": {
   "ana": {
@@ -539,26 +539,26 @@
   }
  ],
  "map_reliability": {
-  "competitive_pc_all": 0.825,
-  "competitive_pc_bronze": 0.153,
-  "competitive_pc_silver": 0.471,
-  "competitive_pc_gold": 0.592,
-  "competitive_pc_platinum": 0.623,
-  "competitive_pc_emerald": 0.59,
-  "competitive_pc_diamond": 0.37,
-  "competitive_pc_master": 0.163,
-  "competitive_pc_grandmaster": 0.043,
-  "competitive_console_all": 0.733,
-  "competitive_console_bronze": 0.063,
-  "competitive_console_silver": 0.255,
-  "competitive_console_gold": 0.414,
-  "competitive_console_platinum": 0.506,
-  "competitive_console_emerald": 0.44,
-  "competitive_console_diamond": 0.25,
-  "competitive_console_master": 0.11,
-  "competitive_console_grandmaster": 0.074,
-  "quickplay_pc_all": 0.819,
-  "quickplay_console_all": 0.638
+  "competitive_pc_all": 0.839,
+  "competitive_pc_bronze": 0.19,
+  "competitive_pc_silver": 0.507,
+  "competitive_pc_gold": 0.629,
+  "competitive_pc_platinum": 0.655,
+  "competitive_pc_emerald": 0.615,
+  "competitive_pc_diamond": 0.416,
+  "competitive_pc_master": 0.17,
+  "competitive_pc_grandmaster": 0.055,
+  "competitive_console_all": 0.747,
+  "competitive_console_bronze": 0.068,
+  "competitive_console_silver": 0.266,
+  "competitive_console_gold": 0.454,
+  "competitive_console_platinum": 0.539,
+  "competitive_console_emerald": 0.462,
+  "competitive_console_diamond": 0.271,
+  "competitive_console_master": 0.111,
+  "competitive_console_grandmaster": 0.066,
+  "quickplay_pc_all": 0.829,
+  "quickplay_console_all": 0.663
  },
  "filters": {
   "modes": [
