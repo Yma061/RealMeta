@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:43:05+00:00",
+ "updated_at": "2026-12-09T19:07:10+00:00",
  "source": "https://overwatch.blizzard.com/en-us/rates/",
  "heroes": {
   "ana": {
@@ -127,6 +127,13 @@
    "subrole": "initiator",
    "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ca48b96dbae6ea7f58ce8a5e73513c8c62b1685bdbf258020fb78bb21a008b5f.png",
    "color": "985ec0ff"
+  },
+  "hudson": {
+   "name": "Hudson",
+   "role": "DAMAGE",
+   "subrole": "specialist",
+   "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
+   "color": "3e2f2fff"
   },
   "illari": {
    "name": "Illari",
@@ -557,8 +564,8 @@
   "competitive_console_diamond": 0.295,
   "competitive_console_master": 0.12,
   "competitive_console_grandmaster": 0.073,
-  "quickplay_pc_all": 0.832,
-  "quickplay_console_all": 0.67
+  "quickplay_pc_all": 0.071,
+  "quickplay_console_all": 0.007
  },
  "filters": {
   "modes": [
