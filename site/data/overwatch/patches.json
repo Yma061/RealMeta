@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-18",
+  "title": "Overwatch Retail Patch Notes – December 18, 2026",
+  "changes": {
+   "dva": "change",
+   "domina": "change",
+   "doomfist": "change",
+   "junker-queen": "change",
+   "reinhardt": "change",
+   "roadhog": "change",
+   "anran": "change",
+   "ashe": "change",
+   "bastion": "change",
+   "junkrat": "change",
+   "pharah": "change",
+   "sierra": "change",
+   "torbjorn": "change",
+   "tracer": "change",
+   "widowmaker": "change",
+   "juno": "change",
+   "mizuki": "change",
+   "sombra": "change"
+  }
+ },
+ {
   "date": "2026-12-17",
   "title": "Overwatch Retail Patch Notes – December 17, 2026",
   "changes": {}
